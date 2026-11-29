@@ -4,7 +4,7 @@
 
 Key Balloons is a desktop overlay for macOS and Windows. As you type in any app, outlined key labels rise from a floating box and fade away in about two seconds. Each press creates its own animation, including repeated presses of the same key.
 
-**[Download](https://github.com/boomsi/key-balloons/releases)** · [Install](#install) · [Use](#use) · [Build from source](#build-from-source) · [Integration guide](docs/mouse-feedback.md)
+**[Download](https://github.com/boomsi/key-balloons/releases)** · [Website](https://boomsi.github.io/key-balloons/) · [Install](#install) · [Use](#use) · [Build from source](#build-from-source) · [Integration guide](docs/mouse-feedback.md)
 
 ![Key Balloons demo showing the keys from star now floating as they are typed](assets/key-balloons-demo.gif)
 

@@ -4,7 +4,7 @@
 
 Key Balloons affiche un boîtier flottant sur macOS et Windows. Lorsque vous tapez dans une application, les touches s’élèvent au-dessus du boîtier puis disparaissent en deux secondes environ. Chaque frappe a sa propre animation, même si vous répétez la même touche.
 
-**[Télécharger](https://github.com/boomsi/key-balloons/releases)** · [Installation](#installation) · [Utilisation](#utilisation) · [Compilation depuis les sources](#compilation-depuis-les-sources) · [Guide d’intégration](docs/mouse-feedback.fr.md)
+**[Télécharger](https://github.com/boomsi/key-balloons/releases)** · [Site officiel](https://boomsi.github.io/key-balloons/) · [Installation](#installation) · [Utilisation](#utilisation) · [Compilation depuis les sources](#compilation-depuis-les-sources) · [Guide d’intégration](docs/mouse-feedback.fr.md)
 
 ![Démonstration de Key Balloons : les touches flottent à mesure que l’on saisit star now](assets/key-balloons-demo.gif)
 

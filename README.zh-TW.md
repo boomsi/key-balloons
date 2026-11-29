@@ -4,7 +4,7 @@
 
 Key Balloons 是 macOS 和 Windows 的桌面懸浮工具。在任何 App 打字時，帶有輪廓的按鍵標籤會從懸浮盒升起，約兩秒後淡出。每次按鍵都有獨立動畫，重複按同一鍵也是如此。
 
-**[下載安裝程式](https://github.com/boomsi/key-balloons/releases)** · [安裝](#安裝) · [使用](#使用) · [從原始碼建置](#從原始碼建置) · [整合指南](docs/mouse-feedback.zh-TW.md)
+**[下載安裝程式](https://github.com/boomsi/key-balloons/releases)** · [官網](https://boomsi.github.io/key-balloons/) · [安裝](#安裝) · [使用](#使用) · [從原始碼建置](#從原始碼建置) · [整合指南](docs/mouse-feedback.zh-TW.md)
 
 ![Key Balloons 示範：輸入 star now 時，按鍵從盒子浮起](assets/key-balloons-demo.gif)
 

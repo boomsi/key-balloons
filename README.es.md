@@ -4,7 +4,7 @@
 
 Key Balloons muestra una caja flotante en el escritorio de macOS y Windows. Al escribir en cualquier aplicación, las etiquetas de las teclas suben desde la caja y se desvanecen en unos dos segundos. Cada pulsación tiene su propia animación, incluidas las pulsaciones repetidas.
 
-**[Descargar](https://github.com/boomsi/key-balloons/releases)** · [Instalación](#instalación) · [Uso](#uso) · [Compilar desde el código fuente](#compilar-desde-el-código-fuente) · [Guía de integración](docs/mouse-feedback.es.md)
+**[Descargar](https://github.com/boomsi/key-balloons/releases)** · [Sitio web](https://boomsi.github.io/key-balloons/) · [Instalación](#instalación) · [Uso](#uso) · [Compilar desde el código fuente](#compilar-desde-el-código-fuente) · [Guía de integración](docs/mouse-feedback.es.md)
 
 ![Demostración de Key Balloons: las teclas flotan al escribir star now](assets/key-balloons-demo.gif)
 

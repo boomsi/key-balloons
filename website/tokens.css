@@ -1,0 +1,19 @@
+:root {
+  color-scheme: dark;
+  --color-paper: #171d1b;
+  --color-panel: #202825;
+  --color-inset: #121715;
+  --color-ink: #edf2ef;
+  --color-muted: #b2c0ba;
+  --color-rule: #3c4a44;
+  --color-accent: #b5e9d6;
+  --color-accent-hover: #d3f5e7;
+  --color-accent-ink: #152820;
+  --color-focus: var(--color-accent);
+  --font-display: "Host Grotesk", "Helvetica Neue", sans-serif;
+  --font-body: var(--font-display);
+  --container: 74rem;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --gap-columns: clamp(2rem, 5vw, 5rem);
+  --radius: 0.625rem;
+}

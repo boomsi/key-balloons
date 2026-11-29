@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Key Balloons | Keystroke and mouse visualizer for macOS and Windows</title>
+  <meta name="description" content="Key Balloons shows keystrokes, mouse clicks, and scrolling in a floating desktop overlay. Download for macOS or Windows and show what you press in demos and recordings.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#171d1b">
+  <link rel="canonical" href="https://boomsi.github.io/key-balloons/">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="sitemap" href="./sitemap.xml" type="application/xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Key Balloons">
+  <meta property="og:title" content="Key Balloons | See what you press">
+  <meta property="og:description" content="A floating keystroke and mouse visualizer for macOS and Windows.">
+  <meta property="og:url" content="https://boomsi.github.io/key-balloons/">
+  <meta property="og:image" content="https://boomsi.github.io/key-balloons/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Key Balloons showing floating keys over a text editor">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Key Balloons",
+      "description": "A floating keystroke and mouse visualizer for macOS and Windows.",
+      "url": "https://boomsi.github.io/key-balloons/",
+      "image": "https://boomsi.github.io/key-balloons/assets/preview.png",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS, Windows",
+      "downloadUrl": "https://github.com/boomsi/key-balloons/releases/latest",
+      "sameAs": "https://github.com/boomsi/key-balloons"
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <img src="./assets/icon.svg" width="36" height="36" alt="">
+        <span>Key Balloons</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#download">Download</a>
+        <a href="https://github.com/boomsi/key-balloons">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" aria-labelledby="intro">
+      <div class="intro-copy">
+        <h1 id="intro">See what you press.</h1>
+        <div>
+          <p class="lead">Key Balloons shows keystrokes and mouse clicks in a floating desktop overlay.</p>
+          <a class="button" href="#download">Get Key Balloons</a>
+        </div>
+      </div>
+      <figure class="demo">
+        <div class="demo-frame">
+          <img src="./assets/preview.png" width="744" height="416" fetchpriority="high" alt="Keys from star now floating above the Key Balloons box">
+          <video id="demo-video" hidden muted loop playsinline controls preload="none" poster="./assets/preview.png" aria-label="Typing star now as each key floats up from the Key Balloons box">
+            <source src="./assets/demo.mp4" type="video/mp4">
+          </video>
+        </div>
+        <figcaption><a id="play-demo" href="./assets/demo.mp4">Play demo</a> <span>Keys from “star now” rise and fade independently.</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="download" id="download" aria-labelledby="download-heading">
+      <div class="container split">
+        <div>
+          <h2 id="download-heading">Download</h2>
+        </div>
+        <ul class="rows">
+          <li>
+            <div>
+              <h3>macOS</h3>
+              <p>Universal installer for Apple silicon and Intel.</p>
+            </div>
+            <a class="download-link" aria-label="Download the macOS DMG" href="https://github.com/boomsi/key-balloons/releases/download/v0.1.0/KeyBalloons-0.1.0-macOS.dmg">Download DMG</a>
+          </li>
+          <li>
+            <div>
+              <h3>Windows</h3>
+              <p>Installer for 64-bit Windows.</p>
+            </div>
+            <a class="download-link" aria-label="Download the Windows EXE" href="https://github.com/boomsi/key-balloons/releases/download/v0.1.0/KeyBalloons-0.1.0-Windows-x64.exe">Download EXE</a>
+          </li>
+          <li class="release-row"><a href="https://github.com/boomsi/key-balloons/releases/latest">Latest release and notes</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container split details" aria-labelledby="details-heading">
+      <h2 id="details-heading">Fits your desktop.</h2>
+      <dl class="rows">
+        <div><dt>Keyboard and mouse</dt><dd>See each key, click and scroll.</dd></div>
+        <div><dt>Size and position</dt><dd>Adjust size and opacity, or snap the box to the screen bottom.</dd></div>
+        <div><dt>Local input</dt><dd>Keystrokes stay on your device.</dd></div>
+      </dl>
+    </section>
+
+    <section class="integrations" aria-labelledby="integrations-heading">
+      <div class="container split">
+        <h2 id="integrations-heading">Plugins and scripts</h2>
+        <div>
+          <p>Local tools can trigger a highlight or subscribe to mouse actions using the mouse feedback protocol.</p>
+          <a href="https://github.com/boomsi/key-balloons/blob/main/docs/mouse-feedback.md">Read the integration guide</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>Key Balloons</span>
+    <nav aria-label="Project links">
+      <a href="https://github.com/boomsi/key-balloons#readme">Documentation</a>
+      <a href="https://github.com/boomsi/key-balloons/blob/main/README.zh.md" lang="zh-Hans">中文</a>
+      <a href="https://github.com/boomsi/key-balloons/issues">Issues</a>
+    </nav>
+  </footer>
+  <script>
+    document.getElementById('play-demo').addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      const video = document.getElementById('demo-video');
+      video.hidden = false;
+      video.focus({ preventScroll: true });
+      video.play().catch(() => { window.location.href = event.currentTarget?.href || './assets/demo.mp4'; });
+    });
+  </script>
+</body>
+</html>

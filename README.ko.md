@@ -4,7 +4,7 @@
 
 Key Balloons는 macOS와 Windows용 데스크톱 오버레이입니다. 어떤 앱에서든 글을 입력하면 윤곽선이 있는 키 이름이 떠 있는 상자에서 올라와 약 2초 후 사라집니다. 같은 키를 반복해서 눌러도 누를 때마다 별도 애니메이션이 표시됩니다.
 
-**[다운로드](https://github.com/boomsi/key-balloons/releases)** · [설치](#설치) · [사용](#사용) · [소스에서 빌드](#소스에서-빌드) · [연동 가이드](docs/mouse-feedback.ko.md)
+**[다운로드](https://github.com/boomsi/key-balloons/releases)** · [공식 웹사이트](https://boomsi.github.io/key-balloons/) · [설치](#설치) · [사용](#사용) · [소스에서 빌드](#소스에서-빌드) · [연동 가이드](docs/mouse-feedback.ko.md)
 
 ![Key Balloons 데모. star now를 입력하면 상자에서 키가 떠오릅니다](assets/key-balloons-demo.gif)
 

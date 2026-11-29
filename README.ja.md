@@ -4,7 +4,7 @@
 
 Key Balloons は macOS と Windows 用のデスクトップオーバーレイです。どのアプリで入力しても、輪郭付きのキーラベルがフローティングボックスから浮かび、約 2 秒で消えます。同じキーを繰り返し押しても、押すたびに個別にアニメーションします。
 
-**[ダウンロード](https://github.com/boomsi/key-balloons/releases)** · [インストール](#インストール) · [使い方](#使い方) · [ソースからビルドする](#ソースからビルドする) · [連携ガイド](docs/mouse-feedback.ja.md)
+**[ダウンロード](https://github.com/boomsi/key-balloons/releases)** · [公式サイト](https://boomsi.github.io/key-balloons/) · [インストール](#インストール) · [使い方](#使い方) · [ソースからビルドする](#ソースからビルドする) · [連携ガイド](docs/mouse-feedback.ja.md)
 
 ![Key Balloons のデモ。star now と入力するとキーがボックスから浮かびます](assets/key-balloons-demo.gif)
 
