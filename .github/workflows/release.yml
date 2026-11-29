@@ -115,12 +115,17 @@ jobs:
       - name: Upload release assets
         env:
           GH_TOKEN: ${{ github.token }}
-          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          RELEASE_ID: ${{ github.event.release.id }}
+          RELEASE_UPLOAD_URL: ${{ github.event.release.upload_url }}
         run: |
-          uploaded=$(gh release view --repo "$GITHUB_REPOSITORY" --json assets \
-            --jq '.assets[] | select(.state == "uploaded") | .name' -- "$RELEASE_TAG")
+          shopt -s failglob
+          uploaded=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID/assets" \
+            --jq '.[] | select(.state == "uploaded") | .name')
+          upload_url="${RELEASE_UPLOAD_URL%%\{*}"
           for installer in assets/installer-macos/*.dmg assets/installer-windows/*.exe; do
-            if ! grep -Fxq -- "${installer##*/}" <<< "$uploaded"; then
-              gh release upload --repo "$GITHUB_REPOSITORY" --clobber -- "$RELEASE_TAG" "$installer"
+            name="${installer##*/}"
+            if ! grep -Fxq -- "$name" <<< "$uploaded"; then
+              gh api --method POST "$upload_url?name=$name" \
+                --header 'Content-Type: application/octet-stream' --input "$installer"
             fi
           done
