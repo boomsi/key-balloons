@@ -16,8 +16,8 @@
   <meta property="og:description" content="A floating keystroke and mouse visualizer for macOS and Windows.">
   <meta property="og:url" content="https://boomsi.github.io/key-balloons/">
   <meta property="og:image" content="https://boomsi.github.io/key-balloons/assets/preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
   <meta property="og:image:alt" content="Key Balloons showing floating keys over a text editor">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap">
@@ -62,12 +62,12 @@
       </div>
       <figure class="demo">
         <div class="demo-frame">
-          <img src="./assets/preview.png" width="744" height="416" fetchpriority="high" alt="Keys from star now floating above the Key Balloons box">
+          <img src="./assets/preview.png" width="1920" height="1080" fetchpriority="high" alt="Keys from star now floating above the Key Balloons box">
           <video id="demo-video" hidden muted loop playsinline controls preload="none" poster="./assets/preview.png" aria-label="Typing star now as each key floats up from the Key Balloons box">
-            <source src="./assets/demo.mp4" type="video/mp4">
+            <source src="./assets/demo-hd.mp4" type="video/mp4">
           </video>
         </div>
-        <figcaption><a id="play-demo" href="./assets/demo.mp4">Play demo</a> <span>Keys from “star now” rise and fade independently.</span></figcaption>
+        <figcaption><a id="play-demo" href="./assets/demo-hd.mp4">Play demo</a> <span>Keys from “star now” rise and fade independently.</span></figcaption>
       </figure>
     </section>
 
@@ -125,13 +125,37 @@
     </nav>
   </footer>
   <script>
-    document.getElementById('play-demo').addEventListener('click', (event) => {
+    const video = document.getElementById('demo-video');
+    const playLink = document.getElementById('play-demo');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    async function playDemo(focus = false) {
+      video.hidden = false;
+      try {
+        await video.play();
+        if (focus) video.focus({ preventScroll: true });
+        playLink.hidden = true;
+      } catch {
+        video.hidden = true;
+        playLink.hidden = false;
+      }
+    }
+
+    playLink.addEventListener('click', (event) => {
       if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
       event.preventDefault();
-      const video = document.getElementById('demo-video');
-      video.hidden = false;
-      video.focus({ preventScroll: true });
-      video.play().catch(() => { window.location.href = event.currentTarget?.href || './assets/demo.mp4'; });
+      playDemo(true);
+    });
+
+    if (!reducedMotion.matches) playDemo();
+    reducedMotion.addEventListener('change', ({ matches }) => {
+      if (matches) {
+        video.pause();
+        video.hidden = true;
+        playLink.hidden = false;
+      } else {
+        playDemo();
+      }
     });
   </script>
 </body>
